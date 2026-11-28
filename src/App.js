@@ -227,6 +227,9 @@ const borderPatterns = {
   tilePink:      { src: "/tilepink.jpg",      label: "Tile Pink",       mode: "repeat", tileWidth: 160 },
   windows:       { src: "/windows.jpg",       label: "Windows",         mode: "cover" },
   newspaper:     { src: "/newspaper.jpg",     label: "Newspaper",       mode: "cover" },
+  flower:       { src: "/flower.jpg",       label: "Flower",          mode: "cover" },
+  lips:       { src: "/lips.jpg",       label: "Lips",            mode: "cover" },
+  pinkswirl:       { src: "/pink swirl.jpg",       label: "Pink Swirl",      mode: "cover" },
 };
 
 // Stable pseudo-random: same seed+salt always returns the same float in [-1, 1].
